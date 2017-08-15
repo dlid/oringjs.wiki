@@ -54,9 +54,11 @@ Get an existing connection based on its connection id.
 
 ### getByProperty()
 
-    promise([[ConnectionBase]][]) this.Connections.getByProperty(stringOrRegExpName, stringOrRegExpValue)
+    promise([[ConnectionBase]][]) this.Connections.getByProperty(name, value)
 
 Find all connections having a property with the specified name, and/or the specified value.
+
+The name and value can be either strings or regular expressions.
 
 ### getAll()
 
