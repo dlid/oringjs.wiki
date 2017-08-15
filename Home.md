@@ -10,6 +10,8 @@
 
 # Quick start
 
+Make sure to check out the [[Examples]] for guide to common operations.
+
 ## Simple server
 
 Create a nodejs script and create a server by importing the oring script.
