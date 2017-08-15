@@ -6,7 +6,7 @@
 
 
 # Client
-[OringClient](Client) - Learn how to use the client library to connect to an Oring server
+[OringClient](OringClient) - Learn how to use the client library to connect to an Oring server
 
 # Quick start
 
