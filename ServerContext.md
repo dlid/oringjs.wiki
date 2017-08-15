@@ -2,7 +2,16 @@
 
 # ServerContext
 
-The server context is accessible using `this` in server events and methods.
+The server context contain utilities to manage and handle the server and the connections to the server.
+
+The ServerContext is accessible using `this` in server events and methods (see server.[[on|OringServer#on]], server.[[setShared|OringServer#setShared]] and [[hub functions|OringServer#hub-functions]]).
+
+- [send](#send)
+- [Connections](#Connections)
+  - getCurrent
+  - getAll
+  - getById
+  - getByProperty
 
 ## send
 
@@ -17,6 +26,10 @@ Use `send` to send events to specified connections
 The connections object will let you find and manage the current connections
 
 ### getCurrent()
+
+    [[ConnectionBase]]? this.Connections.getCurrent()
+
+Get the current connection. This can be null, but is always available in hub and shared functions.
 
 ### getById()
 
