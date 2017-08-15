@@ -18,6 +18,37 @@ A connection request has been made. This event gives you a chance to cancel the 
 
 A client connection has been established and added to the connection manager.
 
+## requestResponse
+
+    server.requestResponse(callbackFunction, isLongRunning)
+
+Create a method that returns a response to the client. A requestResponse method must be resolved or rejected. Resolve will send the response back to the calling client.
+
+### Returning a response
+
+When creating a requestResponse method it will wait to resolve before returning the response back to the client. For LongPolling and EventSource this means that the POST request will be pending until the function is resolved.
+
+    server.setShared('myMethod', server.requestResponse(function(parameters) {
+      var resolve = this.resolve,
+          reject = this.reject;
+          
+          resolve({ message : 'Method was invoked successfully.' });
+    });
+
+### Executing a long running operation
+
+For long running operations it is recommended that you use a long running operation instead. Just set the `isLongRunning` parameter to true.
+
+The method will execute as usual and the POST operation from longPolling and EventSource will receive an answer back at once. But the method will keep running and push the response message to the server after it has been completed.
+
+    server.setShared('myMethod', server.requestResponse(function(parameters) {
+      var resolve = this.resolve,
+          reject = this.reject;
+          setTimeout(function() {
+             resolve({ message : 'This took some time' });
+          }, 5000);
+    });
+
 ## setShared
 
 Create a shared method that can be invoked from the client.
