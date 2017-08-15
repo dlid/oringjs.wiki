@@ -57,6 +57,12 @@ Create a shared method that can be invoked from the client.
 
 Create a hub of methods that can be invoked from the client if the client explicitly joined the hub.
 
+    server.createHub("hubName", {
+      myMethod : function() {}
+    });
+
+### Hub functions
+
 ## start
 
 Start the server
