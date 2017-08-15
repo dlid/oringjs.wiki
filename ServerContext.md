@@ -7,7 +7,7 @@ The server context contain utilities to manage and handle the server and the con
 The ServerContext is accessible using `this` in server events and methods (see server.[[on|OringServer#on]], server.[[setShared|OringServer#setShared]] and [[hub functions|OringServer#hub-functions]]).
 
 - [send](#send)
-- [Connections](#Connections)
+- [Connections](#connections)
   - getCurrent
   - getAll
   - getById
