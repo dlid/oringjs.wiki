@@ -1,4 +1,4 @@
-[[Home|wiki]] » OringServer
+[[Home]] » OringServer
 
 # OringServer
 
