@@ -13,7 +13,7 @@ The ServerContext is accessible using `this` in server events and methods (see s
   - [getById](#getbyid) (`connectionId`)
   - [getByProperty](#getbyproperty) (`name`, `value`)
 - [Hubs](#hubs)
-  - [getConnections] (#getconnections)(`hubName`)
+  - [getConnections](#getconnections) (`hubName`)
 
 
 ## send
@@ -42,7 +42,7 @@ Get the current connection.
 
 ### getById()
 
-   promise([[ConnectionBase]]) this.Connections.getById(id)
+   promise([[ConnectionBase]][]) this.Connections.getById(id)
 
 Get an existing connection based on its connection id.
 
@@ -53,6 +53,10 @@ Get an existing connection based on its connection id.
     });
 
 ### getByProperty()
+
+    promise([[ConnectionBase]][]) this.Connections.getByProperty(stringOrRegExpName, stringOrRegExpValue)
+
+Find all connections having a property with the specified name, and/or the specified value.
 
 ### getAll()
 
