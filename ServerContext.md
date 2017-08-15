@@ -8,10 +8,13 @@ The ServerContext is accessible using `this` in server events and methods (see s
 
 - [send](#send)
 - [Connections](#connections)
-  - getCurrent
-  - getAll
-  - getById
-  - getByProperty
+  - [getCurrent](#getcurrent)
+  - [getAll](#getall) (`filterCallback`)
+  - [getById](#getbyid) (`connectionId`)
+  - [getByProperty](#getbyproperty) (`name`, `value`)
+- [Hubs](#hubs)
+  - [getConnections] (#getconnections)(`hubName`)
+
 
 ## send
 
@@ -23,15 +26,31 @@ Use `send` to send events to specified connections
 
 ## Connections
 
-The connections object will let you find and manage the current connections
+The connections object will let you find and manage the current connections. The ConnectionManager is asynchronous to support other ways of storing the current connections.
 
 ### getCurrent()
 
-    [[ConnectionBase]]? this.Connections.getCurrent()
+    promise([[ConnectionBase]]) this.Connections.getCurrent()
 
-Get the current connection. This can be null, but is always available in hub and shared functions.
+Get the current connection.
+
+    this.Connections.getCurrent().done(function(conn) {
+     console.log("The connection id is " + conn.getConnectionId());
+    }).fail(function() {
+     console.log("The current connection was not found");
+    });
 
 ### getById()
+
+   promise([[ConnectionBase]]) this.Connections.getById(id)
+
+Get an existing connection based on its connection id.
+
+    this.Connections.getById("someid").done(function(conn) {
+     console.log("The connection was retreived");
+    }).fail(function() {
+     console.log("The current connection was not found");
+    });
 
 ### getByProperty()
 
