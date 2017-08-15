@@ -2,6 +2,16 @@
 
 # OringServer
 
+- [setShared](#setshared) - setup a function that clients can call
+- [on](#on) - Subscribe to server related events
+  - connecting - as a connection is requested
+  - connected - when a connection is established
+  - disconnected - when a connection is closed and removed
+  - suspended - when a connection is lost and put to hold in case of it reconnecting
+  - resumed - when a suspended connection is resumed
+- [createHub](#createhub) - create a hub of functions that the client can join
+- [requestResponse](#requestresponse) - used to create request/response functions
+
 ## on
 
     server.on(eventName, function(eventArgs) {
