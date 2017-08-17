@@ -8,6 +8,14 @@
 # Client
 [OringClient](OringClient) - Learn how to use the client library to connect to an Oring server
 
+# Protocols
+
+These are the protocols supported by oringjs. When you start the [[oring client|OringClient]] connections will be attemped in the following order. If one fails, the next one will be attempted. If all fail it will wait a while and then try again until you stop the oring client.
+
+- [[Websocket|protocol_websocket]]
+- [[Server Send Events|protocol_sse]]
+- [[Long Polling|protocol_longPolling]]
+
 # Quick start
 
 Make sure to check out the [[Examples]] for guide to common operations.
