@@ -10,7 +10,7 @@
 
 # Lifecycle
 
-[[Lifecycle|lifecycle] - How are the connections established? What happends when they get disconnected? Read all about it in the
+[[Lifecycle|lifecycle]] - How are the connections established? What happends when they get disconnected? Read all about it in the
 
 # Protocols
 
