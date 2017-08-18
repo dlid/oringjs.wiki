@@ -1,5 +1,12 @@
 Let's do this with examples from the start.
 
+- Connecting
+  - Established connection
+  - Unable to connect (stop)
+- Disconnected
+  - Reconnection attempts (X)
+- Closed connection
+
 # Connect
 
 A client creates an instance of the OringClient and invokes the start-function with its callback. When the client starts it will do the following: 
