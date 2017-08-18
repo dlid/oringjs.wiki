@@ -8,6 +8,10 @@
 # Client
 [OringClient](OringClient) - Learn how to use the client library to connect to an Oring server
 
+# Lifecycle
+
+[[Lifecycle|lifecycle] - How are the connections established? What happends when they get disconnected? Read all about it in the
+
 # Protocols
 
 These are the protocols supported by oringjs. When you start the [[oring client|OringClient]] connections will be attemped in the following order. If one fails, the next one will be attempted. If all fail it will wait a while and then try again until you stop the oring client.
